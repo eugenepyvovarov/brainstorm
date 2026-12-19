@@ -164,8 +164,7 @@ cask "brainstorm" do
   version "$version"
   sha256 "$expected_sha"
 
-  url "$ASSET_URL",
-      verified: "github.com/eugenepyvovarov/"
+  url "$ASSET_URL"
   name "Brainstorm"
   desc "Native macOS mind-map editor with a JSON-first CLI"
   homepage "https://github.com/eugenepyvovarov/brainstorm"
